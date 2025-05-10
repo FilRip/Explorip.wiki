@@ -16,4 +16,4 @@ Replace the Start Menu of the Windows by the one in Explorip (model look like th
 Set the height of Start Menu Window (if replaced with previous setting) (640 by default)
 
 <br><br><br>
-_There is a lot of settings, but can be changed/set with context menu on taskbar_
+_There is a lot of others settings, but can be changed/set with context menu on taskbar_
