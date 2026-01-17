@@ -1,4 +1,4 @@
-### Settings in **HKCU/Software/CoolBytes/Explorip/Taskbar** :
+Settings in **HKCU/Software/CoolBytes/Explorip/Taskbar** :
 
 <br/>
 **DelayBeforeShowThumbnail** : 
