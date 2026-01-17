@@ -17,12 +17,16 @@ Set the height of Start Menu Window (if replaced with previous setting) (640 by 
 
 **CollapseNotifyIcons** :
 Collapse icons in systray that are not pinned.
+
 You can pin/unpin icons in systray by left click with mouse on icon with Ctrl pressed too.
 
 **DateFormat** :
 You can choose how the time (and/or date) are displayed on the right bottom corner
+
 You can add "<%dayofweek%>\r<%t%>\r<%d%>" for example. <%dayofweek%> is replaced by the full label of the day of the week (monday, tuesday, etc...)
+
 Or/And you can use values of Microsoft NET DateFormat, list all of them here :
+
 https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-date-and-time-format-strings
 
 **DelayBeforeCloseThumbnail** :
@@ -33,6 +37,7 @@ Number of milliseconds before show thumbnail of window
 
 **DragGhostBorderColor** :
 Code color of border of task button when you drag it to change order of task button
+
 (Code color is : A,R,G,B)
 
 **DragGhostBorderSize** :
@@ -55,6 +60,7 @@ Maximum (in pixel) of size of application title in task button
 
 **MouseOverBackgroundColor** :
 Code color of task button when mouse over task button
+
 (Code color, like all others, are : A,R,G,B (Alpha(transparency), Red, Green, Blue)
 
 **PopUpCornerRadius** :
@@ -62,6 +68,7 @@ Corner radius of preview of folder in toolbar button (to have rounded popup inst
 
 **ProgressBarHeight** :
 Size (in pixel) of the progress displayed in task button... if the window/application support progress indicator
+
 Zero to set all the task button as the progress bar (only background, to still show icon and title application)
 
 **ReduceTitleWidthWhenTaskbarFull** :
@@ -87,10 +94,12 @@ Corner radius of task button, to have more rounded button instead of rectangular
 
 **TaskButtonProgressBarColor** :
 Code code of the progress displayed in task button... if the window/application support progress indicator
+
 (Code color, like all others, are : A,R,G,B (Alpha(transparency), Red, Green, Blue)
 
 **TaskButtonSelectedColor** :
 Code color of current selected task button application in task bar
+
 (Code color, like all others, are : A,R,G,B (Alpha(transparency), Red, Green, Blue)
 
 **ThumbnailCornerRadius** :
@@ -98,9 +107,11 @@ Corner radius of window that show thumnail preview of windows
 
 **UseJumpList** :
 Enable show "JumpList" (shortcuts of application) of task/application in context menu (right click on task button)
+
 When application support "JumpList", like "Explorer", Web navigator...
 
 
 <br><br><br>
 _There is a lot of others settings, but can be changed/set with context menu on taskbar
+
 There is a subkey for each screen, if you have multi monitor_
