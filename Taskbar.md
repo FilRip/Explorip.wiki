@@ -112,6 +112,5 @@ When application support "JumpList", like "Explorer", Web navigator...
 
 
 <br><br><br>
-_There is a lot of others settings, but can be changed/set with context menu on taskbar
-
-There is a subkey for each screen, if you have multi monitor_
+_There is a lot of others settings, but can be changed/set with context menu on taskbar_<br/>
+_There is a subkey for each screen, if you have multi monitor_
