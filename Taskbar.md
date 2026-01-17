@@ -33,7 +33,7 @@ Number of milliseconds before show thumbnail of window
 
 **DragGhostBorderColor** :
 Code color of border of task button when you drag it to change order of task button<br/>
-(Code color is : A,R,G,B)
+(Code color, like all others, are : A,R,G,B (Alpha(transparency), Red, Green, Blue)
 
 **DragGhostBorderSize** :
 Size (in pixel) of border of task button when you drag it to change order of task button
@@ -57,16 +57,13 @@ Maximum (in pixel) of size of application title in task button
 Code color of task button when mouse over task button<br/>
 (Code color, like all others, are : A,R,G,B (Alpha(transparency), Red, Green, Blue)
 
-<br/>
 **PopUpCornerRadius** :
 Corner radius of preview of folder in toolbar button (to have rounded popup instead of rectangular)
 
-<br/>
 **ProgressBarHeight** :
 Size (in pixel) of the progress displayed in task button... if the window/application support progress indicator<br/>
 Zero to set all the task button as the progress bar (only background, to still show icon and title application)
 
-<br/>
 **ReduceTitleWidthWhenTaskbarFull** :
 Auto reduce max with of title application when taskbar in full, like Explorer, instead of show a scrollbar to have more lines of tasks buttons
 
@@ -88,7 +85,6 @@ Switch to desktop window, when enter "Desktop" button in taskbar (on right botto
 **TaskButtonCornerRadius** :
 Corner radius of task button, to have more rounded button instead of rectangular one
 
-<br/>
 **TaskButtonProgressBarColor** :
 Code code of the progress displayed in task button... if the window/application support progress indicator<br/>
 (Code color, like all others, are : A,R,G,B (Alpha(transparency), Red, Green, Blue)
